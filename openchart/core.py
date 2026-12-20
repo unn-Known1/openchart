@@ -371,6 +371,7 @@ class NSEData:
 
             if not result.get('status') or not result.get('data'):
                 logger.info("No data received for %s (%s)", symbol_info.get('symbol'), payload)
+                print("NSE API RESPONSE:", result)
                 warnings.warn("No data received from the API.", UserWarning)
                 return pd.DataFrame()
 
